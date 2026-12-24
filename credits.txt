@@ -1,0 +1,1 @@
+Cartographie © contributeurs OpenStreetMap · https://www.openstreetmap.org/copyright · données adaptées sous ODbL 1.0 dans city.json · https://opendatacommons.org/licenses/odbl/1-0/ · Three.js MIT (THREE-LICENSE.txt) · textures Poly Haven CC0.
