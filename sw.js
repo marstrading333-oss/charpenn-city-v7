@@ -1,11 +1,11 @@
-const prefix='charpenn-city-v7-',cacheName=prefix+'c5bd34315eb932866d92'
+const prefix='charpenn-city-v7-',cacheName=prefix+'373930236616eaaa0ac4'
 const files=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png']
 const url=name=>new URL(name,self.registration.scope).href
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(cacheName)
   await cache.addAll(files.map(name=>new Request(url(name),{cache:'reload'})))
   const page=await cache.match(url('index.html'))
-  if(!(await page.text()).includes('<!--cc7-c5bd34315eb932866d92-->')){await caches.delete(cacheName);throw Error('Publication incomplète')}
+  if(!(await page.text()).includes('<!--cc7-373930236616eaaa0ac4-->')){await caches.delete(cacheName);throw Error('Publication incomplète')}
 })()))
 // Le worker attend la fermeture des anciens onglets avant de remplacer le jeu.
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
